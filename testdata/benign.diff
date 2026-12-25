@@ -1,0 +1,7 @@
+diff --git a/PKGBUILD b/PKGBUILD
+--- a/PKGBUILD
++++ b/PKGBUILD
+@@ -1,2 +1,2 @@
+ pkgname=demo
+-pkgver=1.0
++pkgver=1.1

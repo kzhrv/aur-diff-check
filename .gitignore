@@ -1,0 +1,7 @@
+/bin/
+/docs
+/coverage.out
+/.kbuild/
+/.home/
+/.maur.lock
+/*.pkg.tar.zst
