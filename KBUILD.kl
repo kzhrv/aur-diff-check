@@ -75,6 +75,7 @@ entry build {
 
   let {
     BUILDDATE = capture { date +%s }
+    PACKAGER  = env.get PACKAGER default="Unknown Packager"
     SIZE = capture {
       pipe { du -sb "$PKGDIR/usr" } { cut -f1 }
     }
@@ -89,7 +90,7 @@ pkgdesc = $DESC
 url = $URL
 arch = x86_64
 builddate = $BUILDDATE
-packager = Svilen Kozhuharov <s@kzhrv.com>
+packager = $PACKAGER
 size = $SIZE
 license = Apache-2.0
 depend = glibc
