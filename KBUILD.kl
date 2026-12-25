@@ -21,6 +21,8 @@ meta {
   depends     = ["glibc"]
   makedepends = ["go", "gcc", "libarchive", "zstd"]
   sources     = []
+  feedback_title = "package-feedback"
+  feedback_uri = "at://did:plc:uyc6uznwijiknub7oem4uksn/org.tangled.track.ticket/1"
 }
 
 entry prepare {
